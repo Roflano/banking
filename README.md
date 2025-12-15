@@ -1,1 +1,1 @@
-# banking
+Saving money was never my strongest trait. To be more exact, I always lived paycheck to paycheck. The idea of opening a savings or deposit account in [Salmon Bank Philippines](https://salmon.ph/) first felt weird to me, like what am I even going to save if I barely have money. Now I think that putting aside even a small but regular amount actually makes sense. So if you’re like me, try putting money into an interest-earning account in a reliable bank. It’s much better than doing nothing.
